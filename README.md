@@ -20,6 +20,8 @@ Agent skills that plan and generate an application's deployment setup. The main 
 | Kubernetes | k8s-manifest-generator, helm-chart-scaffolding |
 | CI/CD | github-actions-templates, jenkinsfile-generator, jenkinsfile-validator |
 | GitOps | gitops-workflow |
+
+Only `deployment-orchestrator` is my own work. All other skills belong to their respective authors (see Credits) and remain under their original licenses. You can replace any of them with an alternative skill that you prefer and does the same job; the orchestrator picks skills by their description.
  
 ## Installation (Claude Code)
  
